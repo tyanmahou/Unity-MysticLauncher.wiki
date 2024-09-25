@@ -19,7 +19,7 @@ PC上のフォルダを登録できます。
 UnityのWindow Menuのショートカットを登録できます。
 
 ### ProcessElement
-PC上のアプリケーション等を登録できます。
+PC上のファイル等を登録できます。
 
 ### RepositoryElement
 リポジトリのローカルへのパスや、リモートのURLを登録できます。

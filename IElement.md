@@ -3,6 +3,8 @@
 ### ActionElement
 ボタンを作成し、`IToolAction`で登録した、アクションを実行します。
 
+[IToolAction の詳細](https://github.com/tyanmahou/Unity-MysticLauncher/wiki/IToolAction)
+
 ### AssetElement
 Unityアセットを登録できます。
 

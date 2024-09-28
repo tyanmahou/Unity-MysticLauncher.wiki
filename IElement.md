@@ -43,6 +43,9 @@ UnityのProjectSettingsやPereferenceへのショートカットを登録でき�
 ### URLElement
 URLを登録し、既定のブラウザで開きます。
 
+### VerticalElement
+鉛直レイアウトの作成。
+
 ## 独自の`IElement`の実装
 
 `IElement`は自由に作成し、追加することが可能です。

@@ -31,9 +31,15 @@ public class MyLogAction : IToolAction
 {
     [SerializeField] string _text;
 
+    // 実行処理
     public void Execute()
     {
         Debug.Log(_text);
+    }
+    // ツールチップ
+    public string Tooltip()
+    {
+        return "Log";
     }
 }
 
